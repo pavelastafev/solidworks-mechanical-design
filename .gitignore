@@ -1,0 +1,8 @@
+# SolidWorks backups / locks / temp
+*.bak
+~$*
+*.SLDPRT.bak
+*.SLDASM.bak
+*.SLDLFP
+swp.*
+.DS_Store
